@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://bb4k5by0e4lfk"]
+
+[ext_resource type="Texture2D" uid="uid://qmnfxi5txo8q" path="res://SpriteArmadura 2d Onylou.png" id="1_euigg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m36ih"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_euigg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D"]
+
+[node name="SpriteArmadura" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_m36ih")
+
+[node name="SpriteCuerpo" type="AnimatedSprite2D" parent="."]
+
+[node name="CollisionShapeNormal" type="CollisionShape2D" parent="."]
+
+[node name="CollisionShapeZero" type="CollisionShape2D" parent="."]
